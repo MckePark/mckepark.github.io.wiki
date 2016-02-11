@@ -1,3 +1,6 @@
+Navigation bar
+Index - About Us - Shop - Contact
+
 Index
 
 
